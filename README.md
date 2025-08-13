@@ -43,6 +43,11 @@ This role is limited to:
 * RHEL 9
 * Fedora CoreOS 38
 * Fedora CoreOS 39
+* Debian 9
+* Debian 10
+* Debian 11
+* Debian 12
+* Debian 13
 
 Role Variables
 --------------
